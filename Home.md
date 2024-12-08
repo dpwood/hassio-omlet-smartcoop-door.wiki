@@ -1,7 +1,3 @@
-# hassio-omlet-smartcoop-door
-
-Home Assistant integration to monitor and control an Omlet Smart Coop Door
-
 The [Smart Automatic Chicken Coop Door](https://www.omlet.co.uk/smart-automatic-chicken-coop-door-opener/) by Omlet, allows your chicken coop door and lighting to be automated and managed via a handy app.
 
 This integration adds some of those most valuable 'smart' features to Home Assistant:
